@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Karriere bei wilkar – Jobs in der Gebäudereinigung Nürnberg (Entwurf)</title>
+<meta name="description" content="Werde Teil von Team Fleißig: Jobs und Ausbildung bei wilkar Gebäudereinigung in Nürnberg. Tarifliche Bezahlung, 30 Urlaubstage, Bewerbung in 2 Minuten.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pages.css">
+<style>
+/* ---------- Karriere ---------- */
+.job-hero h1{font-size:clamp(2.5rem,4.6vw,5.4rem)}
+.job-hero .lead{margin-top:24px}
+.job-hero .hero-img img{object-position:62% 40%}
+.perks-mini{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.perks-mini li{display:flex;gap:12px;align-items:flex-start;background:var(--stone);border-radius:16px;padding:14px 16px;font-weight:600;font-size:.98rem;line-height:1.35}
+.perks-mini .tick{width:24px;height:24px}
+.perks-mini .tick svg{width:13px;height:13px}
+.no-docs{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem;color:var(--grey);margin-left:4px}
+.hero-bee{position:absolute;right:clamp(-30px,-1.5vw,-10px);bottom:-50px;width:clamp(130px,13vw,200px);animation:hover 5s ease-in-out infinite;filter:drop-shadow(0 18px 24px rgba(0,0,0,.18))}
+@keyframes hover{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(2deg)}}
+
+.jobs{padding-block:var(--section)}
+.jobs-head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,96px);align-items:end;margin-bottom:clamp(40px,4vw,72px)}
+.job-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.job{display:flex;flex-direction:column;background:var(--stone);border-radius:26px;overflow:hidden;text-decoration:none;transition:transform .35s var(--ease),background .3s}
+.job:hover{transform:translateY(-6px);background:var(--stone-2)}
+.job figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:var(--stone-2)}
+.job figure img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.job:hover figure img{transform:scale(1.05)}
+.job-body{padding:clamp(22px,2.4vw,34px);display:flex;flex-direction:column;gap:12px;flex:1}
+.job-kind{align-self:flex-start;background:var(--ink);color:var(--white);font-size:.85rem;font-weight:600;padding:6px 12px;border-radius:999px}
+.job-kind.azubi{background:var(--yellow);color:var(--ink)}
+.job h3{font-size:clamp(1.3rem,1.7vw,1.65rem);letter-spacing:-.02em;line-height:1.15}
+.job p{font-size:1rem;color:var(--grey)}
+.job .more{margin-top:auto;padding-top:12px;display:flex;align-items:center;gap:10px;font-weight:700}
+.job .more svg{width:20px;height:20px;transition:transform .3s var(--ease)}
+.job:hover .more svg{transform:translateX(5px)}
+
+.benefits{background:var(--ink);padding-block:var(--section)}
+.benefit-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:clamp(40px,4vw,72px)}
+.ben{background:var(--ink-2);border-radius:26px;padding:clamp(26px,2.8vw,44px);display:flex;flex-direction:column;gap:16px}
+.ben .big{font-size:clamp(5rem,9vw,9rem);font-weight:800;letter-spacing:-.06em;line-height:.8;color:var(--yellow)}
+.ben h3{font-size:clamp(1.3rem,1.8vw,1.7rem);letter-spacing:-.02em;line-height:1.15}
+.ben p{color:var(--grey-light)}
+.ben.first{background:var(--yellow);color:var(--ink)}
+.ben.first .big{color:var(--ink)}
+.ben.first p{color:var(--ink)}
+.ben ul{display:grid;gap:8px;margin-top:4px}
+.ben ul li{display:flex;gap:10px;color:var(--white)}
+.ben ul li::before{content:"";flex:none;width:9px;height:9px;border-radius:2px;background:var(--yellow);transform:rotate(45deg);margin-top:.55em}
+
+.team{padding-block:var(--section)}
+.team-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(40px,6vw,120px);align-items:center}
+.team .lead{margin-top:24px;color:var(--ink)}
+.team .lead b{font-weight:700}
+.gallery{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:14px;aspect-ratio:1.35/1}
+.gallery figure{margin:0;border-radius:22px;overflow:hidden;background:var(--stone-2)}
+.gallery figure:first-child{grid-row:1/3}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.gallery figure:hover img{transform:scale(1.04)}
+
+.apply{background:var(--stone);padding-block:var(--section)}
+.apply ol{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:clamp(40px,4vw,64px);counter-reset:s}
+.apply ol li{counter-increment:s;background:var(--white);border-radius:22px;padding:clamp(24px,2.6vw,40px);display:flex;flex-direction:column;gap:16px}
+.apply ol li::before{content:counter(s);font-size:clamp(3.4rem,5vw,5.4rem);font-weight:800;letter-spacing:-.05em;line-height:.85}
+.apply ol li:first-child{background:var(--yellow)}
+.apply ol h3{font-size:clamp(1.2rem,1.5vw,1.45rem);line-height:1.25;letter-spacing:-.02em}
+.apply ol p{font-size:1rem}
+.apply .cta-row{margin-top:40px}
+
+.classic{padding-block:var(--section)}
+.classic-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,120px);align-items:center}
+.classic .lead{margin-top:24px;color:var(--ink)}
+.classic address{font-style:normal;margin-top:28px;font-size:1.1rem;line-height:1.7}
+.classic address strong{font-weight:700}
+.person{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:var(--ink);color:var(--white);border-radius:28px;overflow:hidden}
+.person figure{margin:0;min-height:100%;background:var(--ink-3)}
+.person figure img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.person-body{padding:clamp(26px,3vw,48px);display:flex;flex-direction:column;justify-content:center;gap:6px}
+.person-body small{color:var(--grey-light);font-size:.95rem}
+.person-body strong{font-size:clamp(1.5rem,2.2vw,2.1rem);letter-spacing:-.03em;line-height:1.1}
+.person-body span{color:var(--grey-light)}
+.person-body a{display:flex;align-items:center;gap:12px;color:var(--white);text-decoration:none;font-weight:600;margin-top:10px}
+.person-body a:first-of-type{margin-top:22px}
+.person-body a svg{width:22px;height:22px;color:var(--yellow);flex:none}
+.person-body a:hover span{text-decoration:underline}
+
+.final .final-bee{width:clamp(150px,16vw,240px);justify-self:end;animation:hover 5s ease-in-out infinite}
+
+@media (max-width:1100px){.benefit-grid{grid-template-columns:1fr 1fr}.ben.first{grid-column:1/-1}}
+@media (max-width:900px){
+  .jobs-head,.job-list,.team-grid,.apply ol,.classic-grid,.benefit-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-bee{right:8px;bottom:-40px;width:120px}
+  .gallery{order:2}
+  .final .final-bee{justify-self:start;order:-1;width:130px}
+}
+@media (max-width:560px){
+  .perks-mini{grid-template-columns:1fr}
+  .job-hero h1{font-size:clamp(2.1rem,9.4vw,2.6rem)}
+  .person{grid-template-columns:1fr}
+  .person figure{aspect-ratio:4/3}
+  .no-docs{margin:8px 0 0}
+}
+</style>
+</head>
+<body class="no-js">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6.6 3.5h3l1.5 4.2-2.1 1.4a11 11 0 005.9 5.9l1.4-2.1 4.2 1.5v3a2 2 0 01-2.2 2A16.5 16.5 0 014.6 5.7a2 2 0 012-2.2z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8.5" r="3.8"/><path stroke-linecap="round" d="M4.5 20c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></symbol>
+</svg>
+
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="wilkar Startseite"><img src="https://www.wilkar.de/files/layout/image/logo-c8319b8d.jpg" alt="wilkar" width="200" height="52"></a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <div class="dd"><a href="leistungen.html">Leistungen <svg><use href="#i-down"/></svg></a><div class="menu"><a href="leistungen.html">Alle Leistungen</a><a href="gebaeudereinigung.html">Gebäudereinigung</a><a href="unterhaltsreinigung.html">Unterhaltsreinigung</a><a href="bueroreinigung.html">Büroreinigung</a><a href="glasreinigung.html">Glasreinigung</a><a href="fassadenreinigung.html">Fassadenreinigung</a><a href="industriereinigung.html">Industrie- und Baureinigung</a><a href="spezial-und-grundreinigung.html">Spezial- und Grundreinigung</a><a href="praxisreinigung-desinfektion.html">Praxisreinigung</a><a href="aussenanlagenpflege.html">Außenanlagen &amp; Winterdienst</a><a href="grundreinigung-teppichreinigung.html">Grundreinigung</a><a href="teppichreinigung.html">Teppichreinigung</a><a href="klinikreinigung-desinfektion.html">Klinikreinigung</a><a href="schwimmbadreinigung.html">Schwimmbadreinigung</a><a href="leistungen_kaugummientfernung.html">Kaugummientfernung</a><a href="virenschutz-2.html">Hygienekonzept Virenschutz</a></div></div><div class="dd"><a href="unternehmen.html">Unternehmen <svg><use href="#i-down"/></svg></a><div class="menu"><a href="unternehmen.html">Über wilkar</a><a href="team.html">Team Fleißig</a><a href="zertifikate.html">Zertifikate</a><a href="nachhaltigkeit.html">Nachhaltigkeit</a><a href="soziale-verantwortung.html">Soziale Verantwortung</a><a href="virenschutz.html">Virenschutz</a></div></div><div class="dd"><a href="einsatzgebiete.html">Einsatzgebiete <svg><use href="#i-down"/></svg></a><div class="menu"><a href="einsatzgebiete.html">Alle Einsatzgebiete</a><a href="muenchen.html">München</a><a href="gebaeudereinigung-fuerth.html">Fürth</a><a href="gebaeudereinigung-erlangen.html">Erlangen</a><a href="gebaeudereinigung-schwabach.html">Schwabach</a><a href="gebaeudereinigung-roth.html">Roth</a><a href="gebaeudereinigung-ansbach.html">Ansbach</a><a href="gebaeudereinigung-forchheim.html">Forchheim</a><a href="gebaeudereinigung-bamberg.html">Bamberg</a><a href="gebaeudereinigung-lauf-an-der-pegnitz.html">Lauf an der Pegnitz</a><a href="gebaeudereinigung-neumarkt-in-der-oberpfalz.html">Neumarkt i. d. OPf.</a><a href="einsatzgebiete-muenchen.html">Großraum München</a></div></div>
+      <a href="karriere.html" aria-current="page">Karriere</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <div class="tools">
+      <a class="icon-btn hide-m" href="mailto:info@wilkar.de" aria-label="E-Mail an wilkar"><svg><use href="#i-mail"/></svg></a>
+      <a class="icon-btn" href="tel:09119959050" aria-label="wilkar anrufen"><svg><use href="#i-phone"/></svg></a>
+      <a class="login-btn hide-m" href="#login" data-soon="Kunden-Login"><svg><use href="#i-user"/></svg><span>Login</span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="mnav" aria-label="Menü öffnen"><svg><use href="#i-menu"/></svg></button>
+    </div>
+    <a class="btn btn-dark" href="kontakt.html">Angebot anfragen <svg><use href="#i-arrow"/></svg></a>
+  </div>
+  <nav class="mobile-nav" id="mnav" aria-label="Mobile Navigation">
+    <details><summary>Leistungen <svg><use href="#i-down"/></svg></summary><a href="leistungen.html">Alle Leistungen</a><a href="gebaeudereinigung.html">Gebäudereinigung</a><a href="unterhaltsreinigung.html">Unterhaltsreinigung</a><a href="bueroreinigung.html">Büroreinigung</a><a href="glasreinigung.html">Glasreinigung</a><a href="fassadenreinigung.html">Fassadenreinigung</a><a href="industriereinigung.html">Industrie- und Baureinigung</a><a href="spezial-und-grundreinigung.html">Spezial- und Grundreinigung</a><a href="praxisreinigung-desinfektion.html">Praxisreinigung</a><a href="aussenanlagenpflege.html">Außenanlagen &amp; Winterdienst</a><a href="grundreinigung-teppichreinigung.html">Grundreinigung</a><a href="teppichreinigung.html">Teppichreinigung</a><a href="klinikreinigung-desinfektion.html">Klinikreinigung</a><a href="schwimmbadreinigung.html">Schwimmbadreinigung</a><a href="leistungen_kaugummientfernung.html">Kaugummientfernung</a><a href="virenschutz-2.html">Hygienekonzept Virenschutz</a></details><details><summary>Unternehmen <svg><use href="#i-down"/></svg></summary><a href="unternehmen.html">Über wilkar</a><a href="team.html">Team Fleißig</a><a href="zertifikate.html">Zertifikate</a><a href="nachhaltigkeit.html">Nachhaltigkeit</a><a href="soziale-verantwortung.html">Soziale Verantwortung</a><a href="virenschutz.html">Virenschutz</a></details><details><summary>Einsatzgebiete <svg><use href="#i-down"/></svg></summary><a href="einsatzgebiete.html">Alle Einsatzgebiete</a><a href="muenchen.html">München</a><a href="gebaeudereinigung-fuerth.html">Fürth</a><a href="gebaeudereinigung-erlangen.html">Erlangen</a><a href="gebaeudereinigung-schwabach.html">Schwabach</a><a href="gebaeudereinigung-roth.html">Roth</a><a href="gebaeudereinigung-ansbach.html">Ansbach</a><a href="gebaeudereinigung-forchheim.html">Forchheim</a><a href="gebaeudereinigung-bamberg.html">Bamberg</a><a href="gebaeudereinigung-lauf-an-der-pegnitz.html">Lauf an der Pegnitz</a><a href="gebaeudereinigung-neumarkt-in-der-oberpfalz.html">Neumarkt i. d. OPf.</a><a href="einsatzgebiete-muenchen.html">Großraum München</a></details>
+    <a href="karriere.html">Karriere</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="#login" data-soon="Kunden-Login">Kunden-Login</a>
+    <a class="btn btn-yellow" href="kontakt.html">Angebot anfragen <svg><use href="#i-arrow"/></svg></a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero job-hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <nav class="crumbs" aria-label="Brotkrumen" style="display:flex;gap:8px;font-size:.9rem;color:var(--grey);margin-bottom:28px"><a href="index.html" style="text-decoration:none">Startseite</a><span aria-hidden="true">/</span><span aria-current="page" style="color:var(--ink);font-weight:600">Karriere</span></nav>
+      <h1 class="rv">Werde Teil von Team Fleißig</h1>
+      <p class="lead rv">Karriere bei wilkar Gebäudereinigung in Nürnberg: ein Job, auf den du dich verlassen kannst – fair, sicher und mit Wertschätzung.</p>
+      <ul class="perks-mini rv">
+        <li><span class="tick"><svg><use href="#i-check"/></svg></span>Faire Vergütung nach Tarif &amp; 30 Urlaubstage</li>
+        <li><span class="tick"><svg><use href="#i-check"/></svg></span>Planbare Arbeitszeiten &amp; stabiles Umfeld</li>
+        <li><span class="tick"><svg><use href="#i-check"/></svg></span>Weiterbildung &amp; echte Entwicklungschancen</li>
+        <li><span class="tick"><svg><use href="#i-check"/></svg></span>Familiäres Team mit Respekt und Zusammenhalt</li>
+      </ul>
+      <div class="hero-actions rv">
+        <a class="btn btn-yellow" href="https://jobs.wilkar.de/">In 2 Minuten bewerben <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line" href="#stellen">Offene Stellen</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="hero-img"><img src="https://jobs.wilkar.de/files/content/jobs/Azubis-Gebaeudereinigung.jpg" alt="Zwei lächelnde Auszubildende von wilkar in Arbeitskleidung" fetchpriority="high"></div>
+      <img class="hero-bee" src="https://www.wilkar.de/files/content/leistungen/unterhaltsreinigung/Fensterbiene-Frei.png" alt="Die wilkar-Biene von Team Fleißig" width="814" height="915">
+    </div>
+  </div>
+</section>
+
+<!-- STELLEN -->
+<section class="jobs" id="stellen">
+  <div class="wrap">
+    <div class="jobs-head">
+      <h2 class="h2 rv">Aktuelle Stellenangebote</h2>
+      <p class="lead rv">Wir suchen motivierte Mitarbeiterinnen und Mitarbeiter, die Freude an ihrem Beruf haben. Bewerbungsunterlagen brauchst du dafür nicht.</p>
+    </div>
+    <div class="job-list">
+      <a class="job rv" href="https://jobs.wilkar.de/">
+        <figure><img src="https://jobs.wilkar.de/files/content/jobs/header_job_reinigungskraft.jpg" alt="wilkar-Reinigungskraft reinigt einen Tisch" loading="lazy"></figure>
+        <div class="job-body">
+          <span class="job-kind">Job</span>
+          <h3>Reinigungskraft (m/w/d)</h3>
+          <p>Für Büros, Praxen und Gewerbeobjekte in Nürnberg und der Metropolregion.</p>
+          <span class="more">Jetzt bewerben <svg><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+      <a class="job rv" href="https://jobs.wilkar.de/">
+        <figure><img src="https://jobs.wilkar.de/files/content/jobs/Azubis-Gebaeudereinigung.jpg" alt="Auszubildende in der Gebäudereinigung" loading="lazy" style="object-position:62% 40%"></figure>
+        <div class="job-body">
+          <span class="job-kind azubi">Ausbildung</span>
+          <h3>Ausbildung zum Gebäudereiniger (m/w/d)</h3>
+          <p>Lerne das Handwerk im Meisterbetrieb – mit Technik, Verantwortung und Zukunft.</p>
+          <span class="more">Jetzt bewerben <svg><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+      <a class="job rv" href="https://jobs.wilkar.de/">
+        <figure><img src="https://jobs.wilkar.de/files/content/jobs/portrait_azubi_buero.jpg" alt="Auszubildende im Büro von wilkar" loading="lazy" style="object-position:40% 40%"></figure>
+        <div class="job-body">
+          <span class="job-kind azubi">Ausbildung</span>
+          <h3>Ausbildung Kaufmann/-frau für Büromanagement (m/w/d)</h3>
+          <p>Organisation, Kundenkontakt und Verwaltung – im Herzen unseres Teams.</p>
+          <span class="more">Jetzt bewerben <svg><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- VORTEILE -->
+<section class="benefits on-dark">
+  <div class="wrap">
+    <h2 class="h2 rv">Das bekommst du bei uns</h2>
+    <div class="benefit-grid">
+      <div class="ben first rv">
+        <span class="big">30</span>
+        <h3>Urlaubstage</h3>
+        <p>Flexibel planbar – für die optimale Vereinbarkeit von Familie und Beruf.</p>
+      </div>
+      <div class="ben rv">
+        <h3>Attraktive Vergütung</h3>
+        <p>Stundenlohn nach geltendem Tarifvertrag. Dazu jedes Jahr eine breite Auswahl an Schulungen für deine persönliche und berufliche Entwicklung.</p>
+      </div>
+      <div class="ben rv">
+        <h3>Rabatte &amp; Extras</h3>
+        <ul>
+          <li>Rabatte und Vergünstigungen über die BC-App</li>
+          <li>Wasser und Kaffee gratis</li>
+          <li>Arbeitskleidung wird kostenlos gestellt</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team">
+  <div class="wrap team-grid">
+    <div>
+      <h2 class="h2 rv">Seit 30 Jahren ein starkes Team</h2>
+      <p class="lead rv">Das <b>„Team Fleißig“</b> der wilkar GmbH reinigt groß- und mittelständische Unternehmen und viele weitere Objekte aus allen Branchen. Mehr als die Hälfte unserer Mitarbeiterinnen und Mitarbeiter ist voll- oder teilzeitbeschäftigt.</p>
+      <p class="lead rv" style="margin-top:16px">Bei uns zählt, was du mitbringst: Zuverlässigkeit, Freude an der Arbeit und Lust auf ein Team, das zusammenhält.</p>
+    </div>
+    <div class="gallery rv">
+      <figure><img src="https://jobs.wilkar.de/assets/images/b/galerie1-387ff2c6.jpg" alt="wilkar-Mitarbeiterin bei der Reinigung" loading="lazy" style="object-position:30% 50%"></figure>
+      <figure><img src="https://jobs.wilkar.de/assets/images/2/galerie3-489f73c7.jpg" alt="Zwei wilkar-Mitarbeiter in einem historischen Gebäude" loading="lazy"></figure>
+      <figure><img src="https://jobs.wilkar.de/assets/images/6/galerie2-e057fb16.jpg" alt="wilkar-Mitarbeiter bei der Glasreinigung" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- BEWERBUNG -->
+<section class="apply">
+  <div class="wrap">
+    <h2 class="h2 rv">Schnell und unkompliziert bewerben</h2>
+    <ol>
+      <li class="rv"><h3>Auf „Jetzt bewerben“ klicken</h3><p>Ganz ohne Bewerbungsunterlagen – in nur 2 Minuten erledigt.</p></li>
+      <li class="rv"><h3>Kurzes Erstgespräch</h3><p>Persönlich oder am Telefon finden wir heraus, ob die Chemie stimmt.</p></li>
+      <li class="rv"><h3>Probearbeiten</h3><p>Du lernst deinen zukünftigen Arbeitsplatz und dein Team in Ruhe kennen.</p></li>
+    </ol>
+    <div class="cta-row rv"><a class="btn btn-dark" href="https://jobs.wilkar.de/">In 2 Minuten bewerben <svg><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<!-- KLASSISCH -->
+<section class="classic">
+  <div class="wrap classic-grid">
+    <div>
+      <h2 class="h2 rv">Lieber klassisch bewerben?</h2>
+      <p class="lead rv">Natürlich gern – mit Lebenslauf, Zeugnissen, deiner Gehaltsvorstellung und dem frühestmöglichen Eintrittstermin.</p>
+      <address class="rv"><strong>wilkar GmbH</strong><br>Glas- und Gebäudereinigung<br>Klingenhofstr. 52<br>90411 Nürnberg</address>
+    </div>
+    <div class="person rv">
+      <figure><img src="https://jobs.wilkar.de/files/content/jobs/kristina-hafner-personal.jpg" alt="Kristina Hafner, Ansprechpartnerin Personal bei wilkar" loading="lazy"></figure>
+      <div class="person-body">
+        <small>Deine Ansprechpartnerin</small>
+        <strong>Kristina Hafner</strong>
+        <a href="tel:+4991199590559"><svg><use href="#i-phone"/></svg><span>0911 995905-59</span></a>
+        <a href="mailto:info@wilkar.de"><svg><use href="#i-mail"/></svg><span>info@wilkar.de</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABSCHLUSS -->
+<section class="final" id="kontakt">
+  <div class="wrap final-grid">
+    <div>
+      <h2 class="rv">Bewirb dich jetzt in&nbsp;2&nbsp;Minuten</h2>
+      <p class="lead rv" style="margin-top:24px">Keine Unterlagen, kein Anschreiben. Ein paar Angaben genügen – wir melden uns bei dir.</p>
+      <div class="cta-row rv">
+        <a class="btn btn-dark" href="https://jobs.wilkar.de/">Jetzt bewerben <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line" href="tel:+4991199590559">Anrufen: 0911 995905-59</a>
+      </div>
+    </div>
+    <img class="final-bee rv" src="https://www.wilkar.de/files/content/muenchen/Muenchen-Biene.png" alt="Zwei wilkar-Bienen beim Händeschütteln" width="228" height="204" loading="lazy">
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>Über uns</h3>
+        <address><strong>wilkar GmbH</strong><br>Glas- und Gebäudereinigung<br>Klingenhofstr. 52<br>90411 Nürnberg<br><a href="tel:09119959050">Telefon 0911 9959050</a><br><a href="mailto:info@wilkar.de">info@wilkar.de</a></address>
+      </div>
+      <div>
+        <h3>Navigation</h3>
+        <ul><li><a href="leistungen.html">Leistungen</a></li><li><a href="unternehmen.html">Unternehmen</a></li><li><a href="team.html">Team</a></li><li><a href="einsatzgebiete.html">Einsatzgebiete</a></li><li><a href="karriere.html">Karriere</a></li><li><a href="kontakt.html">Kontakt</a></li></ul>
+      </div>
+      <div>
+        <h3>Rechtliches</h3>
+        <ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="art-13-dsgvo.html">Art. 13 DSGVO</a></li><li><a href="barrierefreiheit.html">Barrierefreiheit</a></li></ul>
+      </div>
+      <div>
+        <h3>Social Media</h3>
+        <ul><li><a href="#">Facebook</a></li><li><a href="#">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-name" aria-hidden="true">wilkar</div>
+    <div class="foot-base"><span>© wilkar GmbH</span><span>Entwurf: Shaperience</span></div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
