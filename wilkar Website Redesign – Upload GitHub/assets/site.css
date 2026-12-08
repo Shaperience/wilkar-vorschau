@@ -91,7 +91,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* ---------- Hero ---------- */
 .hero{padding-top:clamp(36px,5vw,80px);padding-bottom:clamp(40px,5vw,72px)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(32px,5vw,96px);align-items:center}
-.hero h1{font-size:clamp(2.5rem,4.4vw,5.2rem);font-weight:800;letter-spacing:-.035em;line-height:1}
+.hero-text{container-type:inline-size} .hero h1{font-size:clamp(2.2rem,min(4.4vw,8.4cqw),5.2rem);font-weight:800;letter-spacing:-.035em;line-height:1}
 .hero h1 span{display:block}
 .hero h1 .line2{color:var(--ink)}
 .hero h1 .line2::after{content:"";display:inline-block;width:.32em;height:.32em;background:var(--yellow);border-radius:50%;margin-left:.08em;vertical-align:baseline}
